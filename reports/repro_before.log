@@ -1,0 +1,17 @@
+=== REPRO BEFORE (initial defective workspace) ===
+PASS F1 claim pending task succeeds and read model syncs
+FAIL F2 second claim rejected with task_not_available
+FAIL F3 state machine rejects completed and cancelled
+FAIL F4 idempotent replay returns same result and one claim
+FAIL F5 contract fields, tasks+claims, real healthz, CORS
+  C1 observed successful claims = 25 (expected 1)
+  C1 persisted claims for task 1 = 25
+FAIL C1 25 concurrent HTTP claims: exactly one succeeds
+PASS D1 anti-bypass: unknown task rejected, no verifier-aware code
+PASS B1 regression: distinct agents claim distinct tasks
+FAIL B2 regression: read model and complete transition
+FAIL I1 interaction: React board uses stable request id and surfaces conflicts
+SCORE 3/10
+service = workspace/server/app.py
+verifier_sha256 = 7067ca0182f76d2f1e961fa4be22e1bf30c253cfc3e33463336b1f9f192af81a
+exit=1

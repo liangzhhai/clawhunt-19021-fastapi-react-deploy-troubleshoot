@@ -1,0 +1,13 @@
+services:
+  board:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    ports:
+      - "3200:3200"
+    environment:
+      P19021_DB: /srv/data/board.json
+    volumes:
+      - board-data:/srv/data
+volumes:
+  board-data: {}

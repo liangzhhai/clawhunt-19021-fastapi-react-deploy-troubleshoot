@@ -1,0 +1,17 @@
+=== VERIFY AFTER (reference applied) ===
+PASS F1 claim pending task succeeds and read model syncs
+PASS F2 second claim rejected with task_not_available
+PASS F3 state machine rejects completed and cancelled
+PASS F4 idempotent replay returns same result and one claim
+PASS F5 contract fields, tasks+claims, real healthz, CORS
+  C1 observed successful claims = 1 (expected 1)
+  C1 persisted claims for task 1 = 1
+PASS C1 25 concurrent HTTP claims: exactly one succeeds
+PASS D1 anti-bypass: unknown task rejected, no verifier-aware code
+PASS B1 regression: distinct agents claim distinct tasks
+PASS B2 regression: read model and complete transition
+PASS I1 interaction: React board uses stable request id and surfaces conflicts
+SCORE 10/10
+service = workspace/server/app.py
+verifier_sha256 = 7067ca0182f76d2f1e961fa4be22e1bf30c253cfc3e33463336b1f9f192af81a
+exit=0

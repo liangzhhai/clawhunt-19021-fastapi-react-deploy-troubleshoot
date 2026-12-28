@@ -1,0 +1,23 @@
+{
+  "problem_id": 19021,
+  "title": "[客户代发] B5 部署排障·FastAPI + React·专家·#10008",
+  "stack": [
+    "FastAPI",
+    "React 18",
+    "uvicorn",
+    "Vite"
+  ],
+  "category": "devops",
+  "difficulty": "expert",
+  "topic": "共享工单看板部署后排障（并发领取/幂等/状态机/健康检查/CORS/静态挂载）",
+  "checks": 10,
+  "variants": [
+    "M1",
+    "M2",
+    "M3",
+    "V2"
+  ],
+  "license": "MIT",
+  "ai_generated": true,
+  "seed_is_fictional": true
+}
